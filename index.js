@@ -12,7 +12,7 @@ const MONITORED_CHANNELS = [
 const SHEET_TAB = 'Sheet1';
 
 // ---- Google Sheets Auth ----
-const credentials = JSON.parse(fs.readFileSync(process.env.GOOGLE_CREDENTIALS_PATH));
+const credentials = JSON.parse(process.env.GOOGLE_CREDENTIALS_JSON);
 const auth = new google.auth.GoogleAuth({
   credentials,
   scopes: ['https://www.googleapis.com/auth/spreadsheets'],
